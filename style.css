@@ -1,0 +1,264 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #F9F7F2; /* Cream background */
+            color: #073B33; /* Dark Teal text */
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .image1{
+            height: 500px;
+            position: relative;
+            left: 663px;
+            top: -350px;
+        }
+        .image2{
+            height: 500px;
+            position: relative;
+            right: 495px;
+            top: -250px;
+        }
+        
+        .btn-1{
+            position: relative;
+            top: -450px;
+            right: 310px;
+        }
+        /* 2. TEXTURE & UTILITIES */
+        .grainy {
+            position: relative;
+        }
+         
+        .smart{
+            height: 605px;
+        }
+
+        .image-3{
+         background-color: #073B33;
+         border-radius: 10px;
+        }
+
+        .image3{
+            margin-left: 60px;
+        }
+
+        .image10{
+            width: 200px;
+            height: 200px;
+            margin-left: 300px;
+            position: relative;
+            top: -100px;
+        }
+
+        .btn-2{
+            position: relative;
+            top: -200px;
+        }
+        .btn-3{
+            position: relative;
+            top: -0px;
+        }
+
+        .card{
+            height: 400px;
+        }
+
+        .grainy::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65'/%3E%3C/svg%3E");
+            opacity: 0.05;
+            pointer-events: none;
+            border-radius: inherit;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 40px;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            transition: 0.3s ease;
+        }
+
+        .btn-dark {
+            background-color: #073B33;
+            color: #FFFFFF;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 1.5px solid #073B33;
+            color: #073B33;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        /* 3. NAVIGATION */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 0;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: #073B33;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #5E6D6B;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        /* 4. HERO SECTION */
+        .hero {
+            background-color: #FDE8D8; /* Peach background */
+            border-radius: 50px;
+            padding: 110px 40px;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 25px;
+            line-height: 1.1;
+        }
+
+        .hero p {
+            max-width: 550px;
+            margin: 0 auto 40px;
+            opacity: 0.8;
+            font-size: 1.1rem;
+        }
+
+        /* 5. FLEX & GRID LAYOUTS */
+        .flex-row {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+
+        .flex-col {
+            flex: 1;
+            min-width: 320px;
+        }
+
+        .img-placeholder {
+            background-color: #073B33;
+            height: 420px;
+            border-radius: 35px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        /* 6. CARDS */
+        .card {
+            padding: 50px;
+            border-radius: 35px;
+            position: relative;
+        }
+
+        .card-peach { background-color: #FDE8D8; }
+        .card-white { background-color: #FFFFFF; border: 1.5px solid #F0F0F0; }
+
+        /* 7. PARTNERS BAR */
+        .partners {
+            background-color: #FFFFFF;
+            border-radius: 100px;
+            padding: 25px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 80px 0;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+            flex-wrap: wrap;
+        }
+
+        .partner-name {
+            font-weight: 800;
+            opacity: 0.7;
+            font-size: 1.1rem;
+        }
+
+        /* 8. CONTACT & FOOTER */
+        .contact-box {
+            background-color: #FFF9F4;
+            border-radius: 40px;
+            padding: 70px 50px;
+            display: flex;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 15px 0;
+            border: none;
+            border-bottom: 1.5px solid #DDD;
+            background: transparent;
+            margin-bottom: 30px;
+            outline: none;
+            font-family: inherit;
+        }
+
+        .footer-cta {
+            background-color: #073B33;
+            color: #FFFFFF;
+            border-radius: 40px;
+            padding: 80px 40px;
+            text-align: center;
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            padding: 40px 0;
+            border-top: 1px solid #EEEEEE;
+            margin-top: 60px;
+            font-size: 0.9rem;
+            opacity: 0.6;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            nav { flex-direction: column; gap: 20px; }
+            .partners { border-radius: 30px; justify-content: center; gap: 20px; }
+        }
